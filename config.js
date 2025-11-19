@@ -19,8 +19,8 @@ let config = {
 	// ...repoConfig,
 	"extends": [
 		"config:recommended",
-		":prImmediately",
 		"security:minimumReleaseAgeNpm",
+		":prImmediately",
 	],
 }
 

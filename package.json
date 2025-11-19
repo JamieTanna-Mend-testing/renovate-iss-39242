@@ -1,5 +1,5 @@
 {
 	"devDependencies": {
-		"framer-motion": "12.23.24"
+		"@rslib/core": "0.17.1"
 	}
 }
