@@ -22,6 +22,12 @@ let config = {
 		"security:minimumReleaseAgeNpm",
 		":prImmediately",
 	],
+	packageRules: [
+		{
+			matchDatasources: ['npm'],
+			prCreation: 'immediate',
+		}
+	]
 }
 
 module.exports = config;
